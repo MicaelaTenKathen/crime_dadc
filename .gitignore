@@ -1,0 +1,27 @@
+# Entornos virtuales
+.venv/
+venv/
+
+# Cachés de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VSCode
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# Archivos grandes/datos (ajusta según tu caso)
+*.csv
+*.parquet
+*.zip
+*.tar
+*.gz
+data/
+
+*.sqlite
